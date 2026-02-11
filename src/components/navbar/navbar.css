@@ -1,0 +1,17 @@
+nav {
+
+    position: fixed;
+    height: 3rem;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#create-profile {
+
+    height: 100%;
+    width: 5rem;
+    border-radius: 8px;
+    background-color: brown;
+    cursor: pointer;
+}

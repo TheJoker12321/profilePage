@@ -1,0 +1,59 @@
+.cards {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 17rem;
+    width: 13rem;
+    border: 5px solid gray;
+    border-radius: 15px;
+    background-color: white;
+    
+
+}
+
+.header-profile {
+
+    width: 100%;
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.header-profile img {
+
+    margin-top: 1rem;
+    border-radius: 50%;
+    height: 100%;
+    width: 50%;
+
+}
+
+#button {
+
+    height: 100%;
+    width: 5rem;
+    border-radius: 8px;   
+}
+
+.description {
+
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    /* text-overflow: ellipsis;
+  word-wrap: break-word;
+  overflow: hidden;
+  max-height: 3.6em; */
+  overflow: scroll;
+}
+
+.button-div {
+
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+}
